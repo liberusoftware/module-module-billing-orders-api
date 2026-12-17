@@ -3,7 +3,7 @@
   "name": "module-billing-orders-api",
   "display_name": "Billing Orders API",
   "description": "Sanctum-protected API adapter for Billing Orders.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "category": "presentation",
   "provider": "Liberu\\Billing\\Orders\\Api\\OrdersApiServiceProvider",
   "requires": {
